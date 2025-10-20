@@ -149,3 +149,135 @@ header .menu .tell:hover {
   font-weight: bold;
   text-transform: capitalize;
 }
+
+.menu-section {
+  background-image: url('./assets/img/section_our_menu/section_our_menu_bg.jpg');
+  background-size: cover;
+  background-repeat: repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 130px 0 100px;
+}
+
+.menu-section .container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 30px;
+}
+
+.menu-section .container h2 {
+  color: #a92120;
+  text-transform: uppercase;
+  font-size: 70px;
+  font-family: "Raleway", sans-serif;
+  text-align: center;
+  font-weight: bold;
+}
+
+.menu-section .foods {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+}
+
+.menu-section .foods .food {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 100px;
+}
+
+.menu-section .foods .food:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.menu-section .foods .food img {
+  width: 352px;
+}
+
+.menu-section .foods .food div {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+.menu-section .foods .food h3 {
+  font-family: "Economica", sans-serif;
+  font-weight: bold;
+  font-size: 56px;
+}
+
+.menu-section .foods .food table td {
+  font-family: "Raleway", sans-serif;
+  font-weight: bold;
+  font-size: 32px;
+  color: #675e54;
+  text-transform: uppercase;
+}
+
+.menu-section .foods .food table td:first-child {
+  width: 350px;
+}
+
+.map-section {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding-top: 120px;
+}
+
+.map-section h2 {
+  color: #a92120;
+  font-weight: bold;
+  font-size: 70px;
+  font-family: "Raleway", sans-serif;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.map-section div {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+
+.map-section p {
+  font-family: "Raleway", sans-serif;
+  font-size: 24px;
+}
+
+.map-section .googlemaps {
+  width: 100%;
+  height: 600px;
+}
+
+footer {
+  background-color: #0a141e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+}
+
+footer .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer .container div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
